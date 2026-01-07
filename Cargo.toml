@@ -1,0 +1,15 @@
+[package]
+name = "conure"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "food"
+path = "src/food/main.rs"
+
+[[bin]]
+name = "exercise"
+path = "src/exercise/main.rs"
+
+[dependencies]
+toml_edit = "0.24.0"
